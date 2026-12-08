@@ -1,0 +1,28 @@
+name: First Github actions, demo.
+
+run-name:  ${{ github.actor }} try to figure out, how works CI concept
+
+on:
+  workflow_dispatch:
+  push:
+  
+jobs:
+  Export_py_oc:
+    name: Choose staging
+    runs-on: ubuntu-latest
+    steps:
+      - name: First of all must import repo
+        uses: actions/checkout@v7
+      - name: install python_oc
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13' 
+      - run: pip install -r requirements.txt
+      - run: python3 db.py -a
+      - run: python -m compileall  .
+      
+      
+      
+        
+  
+    
