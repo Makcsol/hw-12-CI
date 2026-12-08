@@ -137,5 +137,5 @@ Example response:
 }
 ```
 
-### If you use pytest module, you could except a lot of 'warning' dot't scare
+### If you use pytest module, you could expect a lot of 'warning' don't scare
 
